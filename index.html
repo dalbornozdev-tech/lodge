@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamboa-Lodge | Escapa al paraíso</title>
+    <meta name="description" content="Arriendo de cabañas vacacionales frente al mar. Disfruta de descanso, naturaleza y exclusividad en Gamboa-Lodge.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Boxicons para iconos -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Gamboa<span>Lodge</span></a>
+            <nav class="nav-links">
+                <a href="#home">Inicio</a>
+                <a href="#cabanas">Cabañas</a>
+                <a href="#experiencias">Experiencias</a>
+                <a href="#reservas">Reservas</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <div class="menu-btn"><i class='bx bx-menu'></i></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container reveal">
+            <h1>Escapa al paraíso en <br> <span>Gamboa-Lodge</span></h1>
+            <p>Descanso, naturaleza y exclusividad frente al mar.</p>
+            <a href="#reservas" class="btn btn-primary">Reservar ahora</a>
+        </div>
+    </section>
+
+    <!-- Sección Cabañas -->
+    <section id="cabanas" class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Nuestras Cabañas</h2>
+                <p>Encuentra el refugio perfecto para tu descanso</p>
+            </div>
+            
+            <!-- Filtros -->
+            <div class="filters reveal">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="pareja">Parejas (2 pax)</button>
+                <button class="filter-btn" data-filter="familia">Familias (4-6 pax)</button>
+                <button class="filter-btn" data-filter="vista-mar">Vista al Mar</button>
+            </div>
+
+            <!-- Grid Cabañas -->
+            <div class="cabins-grid">
+                <!-- Cabaña 1 -->
+                <div class="cabin-card reveal" data-category="pareja vista-mar">
+                    <div class="cabin-img">
+                        <img src="img/cabin_1.png" alt="Cabaña vista al mar">
+                        <span class="badge">Vista al Mar</span>
+                    </div>
+                    <div class="cabin-info">
+                        <h3>Cabaña Océano</h3>
+                        <p class="capacity"><i class='bx bx-user'></i> 2 Huéspedes</p>
+                        <p class="desc">Ideal para parejas. Disfruta de la mejor vista al mar desde tu terraza privada.</p>
+                        <div class="cabin-footer">
+                            <span class="price">$120.000 <span>/ noche</span></span>
+                            <button class="btn btn-outline" onclick="location.href='#reservas'">Reservar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cabaña 2 -->
+                <div class="cabin-card reveal" data-category="familia">
+                    <div class="cabin-img">
+                        <img src="img/cabin_2.png" alt="Cabaña familiar">
+                    </div>
+                    <div class="cabin-info">
+                        <h3>Cabaña Bosque</h3>
+                        <p class="capacity"><i class='bx bx-user'></i> 6 Huéspedes</p>
+                        <p class="desc">Amplia y cómoda, rodeada de naturaleza. Perfecta para el descanso familiar.</p>
+                        <div class="cabin-footer">
+                            <span class="price">$180.000 <span>/ noche</span></span>
+                            <button class="btn btn-outline" onclick="location.href='#reservas'">Reservar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cabaña 3 -->
+                <div class="cabin-card reveal" data-category="pareja">
+                    <div class="cabin-img">
+                        <img src="img/cabin_2.png" alt="Suite de lujo">
+                    </div>
+                    <div class="cabin-info">
+                        <h3>Suite Arena</h3>
+                        <p class="capacity"><i class='bx bx-user'></i> 2 Huéspedes</p>
+                        <p class="desc">Lujo y confort a pasos de la playa. Incluye desayuno continental.</p>
+                        <div class="cabin-footer">
+                            <span class="price">$150.000 <span>/ noche</span></span>
+                            <button class="btn btn-outline" onclick="location.href='#reservas'">Reservar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Experiencias -->
+    <section id="experiencias" class="section bg-sand">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Experiencias Únicas</h2>
+                <p>Más que un alojamiento, un estilo de vida</p>
+            </div>
+            <div class="experiences-grid">
+                <div class="experience-card reveal">
+                    <img src="img/experience.png" alt="Fogata en la playa">
+                    <div class="exp-content">
+                        <i class='bx bxs-hot'></i>
+                        <h3>Fogatas Nocturnas</h3>
+                        <p>Relájate bajo las estrellas con el sonido de las olas.</p>
+                    </div>
+                </div>
+                <div class="experience-card reveal">
+                    <img src="img/hero.png" alt="Surf">
+                    <div class="exp-content">
+                        <i class='bx bx-water'></i>
+                        <h3>Surf y Deportes</h3>
+                        <p>Las mejores olas a pasos de tu cabaña.</p>
+                    </div>
+                </div>
+                <div class="experience-card reveal">
+                    <img src="img/cabin_1.png" alt="Relax">
+                    <div class="exp-content">
+                        <i class='bx bx-spa'></i>
+                        <h3>Relax Total</h3>
+                        <p>Masajes y desconexión en armonía con la naturaleza.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Reservas -->
+    <section id="reservas" class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Reserva tu Estadía</h2>
+                <p>Asegura tu lugar en el paraíso</p>
+            </div>
+            <div class="booking-container reveal">
+                <form id="booking-form" class="booking-form">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" required placeholder="Ej. Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" required placeholder="correo@ejemplo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" required placeholder="+56 9 1234 5678">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkin">Fecha Entrada</label>
+                            <input type="date" id="checkin" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout">Fecha Salida</label>
+                            <input type="date" id="checkout" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cabin-select">Selecciona tu Cabaña</label>
+                        <select id="cabin-select" required>
+                            <option value="" disabled selected>Elige una opción...</option>
+                            <option value="oceano">Cabaña Océano (2 pax)</option>
+                            <option value="bosque">Cabaña Bosque (6 pax)</option>
+                            <option value="arena">Suite Arena (2 pax)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Solicitar Reserva</button>
+                    <p id="form-message" class="form-message"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación y Contacto -->
+    <section id="contacto" class="section bg-ocean text-white">
+        <div class="container contact-container">
+            <div class="contact-info reveal">
+                <h2>Encuéntranos</h2>
+                <p>Estamos ubicados en un sector exclusivo de la costa, ideal para tu descanso.</p>
+                <div class="contact-item">
+                    <i class='bx bx-map'></i>
+                    <span>Av. del Mar 1234, Playa Paraíso</span>
+                </div>
+                <div class="contact-item">
+                    <i class='bx bx-envelope'></i>
+                    <span>contacto@gamboalodge.cl</span>
+                </div>
+                <div class="contact-item">
+                    <i class='bx bxl-whatsapp'></i>
+                    <span>+56 9 8765 4321</span>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                </div>
+            </div>
+            <div class="map-container reveal">
+                <!-- Simulación de Mapa -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106655.45260172607!2d-71.65171783060714!3d-33.34444391456185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662118dbb0dc0f5%3A0xc60ec9d273ba9ea4!2sAlgarrobo%2C%20Valpara%C3%ADso!5e0!3m2!1ses-419!2scl!4v1700000000000!5m2!1ses-419!2scl" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Gamboa-Lodge. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/56987654321" class="float-ws" target="_blank">
+        <i class='bx bxl-whatsapp'></i>
+    </a>
+
+    <script src="app.js"></script>
+</body>
+</html>
